@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoamTech | Modern Foam Solutions</title>
+    <!-- Google Fonts: Poppins (Regular, Semi-Bold, Bold) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --matte-black: #1a1a1a;
+            /* Deep Matte Black */
+            --off-white: #f9f9f7;
+            /* Soft Off-White Background */
+            --pure-white: #ffffff;
+            --accent-gray: #e0e0e0;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: var(--off-white);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background: var(--matte-black);
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--off-white);
+            letter-spacing: -0.5px;
+        }
+
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: var(--accent-gray);
+            font-weight: 400;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--pure-white);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--pure-white);
+            text-align: center;
+            /* Using a matte-style industrial photo */
+            background: linear-gradient(rgba(26, 26, 26, 0.8), rgba(26, 26, 26, 0.8)),
+                url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat;
+            margin-bottom: 50px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -2px;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        .btn {
+            background: var(--pure-white);
+            color: var(--matte-black);
+            padding: 16px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            /* Rounded pill shape for a 'fun' feel */
+            font-weight: 600;
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Content Sections */
+        .section {
+            padding: 80px 5%;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--matte-black);
+            margin-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: var(--pure-white);
+            border-radius: 24px;
+            /* More rounded for a friendlier look */
+            overflow: hidden;
+            transition: 0.4s;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .card-img {
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 30px;
+        }
+
+        .card-body h3 {
+            margin-top: 0;
+            font-weight: 600;
+            font-size: 1.5rem;
+            color: var(--matte-black);
+        }
+
+        /* Custom Footer */
+        footer {
+            background: var(--matte-black);
+            color: var(--accent-gray);
+            padding: 80px 5% 30px;
+        }
+
+        .footer-logo {
+            color: var(--pure-white);
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .copyright {
+            margin-top: 50px;
+            font-size: 0.8rem;
+            opacity: 0.5;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FOAM.CO</div>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Soft Tech.<br>Hard Science.</h1>
+            <p>We craft high-grade foam materials for creators, engineers, and dreamers.</p>
+            <a href="#products" class="btn">Explore Materials</a>
+        </div>
+    </section>
+
+    <section class="section" id="products">
+        <div class="section-title">
+            <h2>The Collection</h2>
+            <p>Premium foams for every imaginable use-case.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&q=60&w=600"
+                    alt="Memory Foam" class="card-img">
+                <div class="card-body">
+                    <h3>Cloud Series</h3>
+                    <p>Ultra-responsive memory foam that adapts to your every move.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517404215738-15263e9f9178?auto=format&fit=crop&q=60&w=600"
+                    alt="Studio Foam" class="card-img">
+                <div class="card-body">
+                    <h3>Vibe Check</h3>
+                    <p>Acoustic panels designed to make your studio look as good as it sounds.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1598124146163-36819847286d?auto=format&fit=crop&q=60&w=600"
+                    alt="Industrial" class="card-img">
+                <div class="card-body">
+                    <h3>Armor Core</h3>
+                    <p>Heavy-duty, high-density foam for industrial protection and packaging.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">FOAM.CO</div>
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+            <p style="max-width: 300px;">Designing the future of comfort and protection through advanced polymer
+                science.</p>
+            <div>
+                <p><strong>Work with us</strong></p>
+                <p>hello@foam.co</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 FOAM.CO MANUFACTURING. MADE FOR THE MODERN WORLD.
+        </div>
+    </footer>
+
+</body>
+
+</html>
